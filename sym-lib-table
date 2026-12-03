@@ -1,0 +1,10 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "TVS3301DRBR")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Symbols/TVS3301DRBR.kicad_sym")(options "")(descr ""))
+  (lib (name "BZX84C6V8")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Symbols/BZX84C6V8.kicad_sym")(options "")(descr ""))
+  (lib (name "LMR36520FADDAR")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Symbols/LMR36520FADDAR.kicad_sym")(options "")(descr ""))
+  (lib (name "LTC3115-1")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Symbols/LTC3115-1.kicad_sym")(options "")(descr ""))
+  (lib (name "LTC3115EDHD-1_PBF")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Symbols/LTC3115EDHD-1_PBF.kicad_sym")(options "")(descr ""))
+  (lib (name "SMBJ33CA")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Symbols/SMBJ33CA.kicad_sym")(options "")(descr ""))
+  (lib (name "TVS1401DRBR")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Symbols/TVS1401DRBR.kicad_sym")(options "")(descr ""))
+)

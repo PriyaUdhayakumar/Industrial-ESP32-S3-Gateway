@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Industrial_Gateway")(type "KiCad")(uri "${KIPRJMOD}/Industrial_Gateway.pretty")(options "")(descr ""))
+)

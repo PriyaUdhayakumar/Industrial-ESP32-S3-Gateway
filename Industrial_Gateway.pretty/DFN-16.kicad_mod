@@ -1,0 +1,223 @@
+
+(footprint DFN-16 (layer F.Cu) (tedit 6AD75D30)
+  (descr "")
+  (attr smd)
+  (fp_text reference REF** (at -0.3 -1.15 0) (layer F.SilkS)
+    (effects (font (size 0.551181102362 0.551181102362) (thickness 0.15)))
+  )
+  (fp_text value DFN-16 (at 0.05 1.15 0) (layer F.Fab)
+    (effects (font (size 0.551181102362 0.551181102362) (thickness 0.15)))
+  )
+  (pad 12 smd rect (at 0.25 -1.95) (size 0.25 0.7) (layers F.Cu F.Paste))
+  (pad 11 smd rect (at 0.75 -1.95) (size 0.25 0.7) (layers F.Cu F.Paste))
+  (pad 10 smd rect (at 1.25 -1.95) (size 0.25 0.7) (layers F.Cu F.Paste))
+  (pad 9 smd rect (at 1.75 -1.95) (size 0.25 0.7) (layers F.Cu F.Paste))
+  (pad 6 smd rect (at 0.75 2.0) (size 0.25 0.7) (layers F.Cu F.Paste))
+  (pad 7 smd rect (at 1.25 2.0) (size 0.25 0.7) (layers F.Cu F.Paste))
+  (pad 8 smd rect (at 1.75 2.0) (size 0.25 0.7) (layers F.Cu F.Paste))
+  (pad 1 smd rect (at -1.75 2.0) (size 0.25 0.7) (layers F.Cu F.Paste))
+  (pad 2 smd rect (at -1.25 2.0) (size 0.25 0.7) (layers F.Cu F.Paste))
+  (pad 3 smd rect (at -0.75 2.0) (size 0.25 0.7) (layers F.Cu F.Paste))
+  (pad 4-5 smd rect (at 0.0 2.0) (size 0.75 0.7) (layers F.Cu F.Paste))
+  (pad 16 smd rect (at -1.75 -1.95) (size 0.25 0.7) (layers F.Cu F.Paste))
+  (pad 15 smd rect (at -1.25 -1.95) (size 0.25 0.7) (layers F.Cu F.Paste))
+  (pad 14 smd rect (at -0.75 -1.95) (size 0.25 0.7) (layers F.Cu F.Paste))
+  (pad 13 smd rect (at -0.25 -1.95) (size 0.25 0.7) (layers F.Cu F.Paste))
+  (pad 17 smd rect (at -0.7 0.0) (size 3.1 2.44) (layers F.Cu))
+  (pad 18 smd rect (at 1.5 0.17) (size 1.3 2.1) (layers F.Cu))
+  (fp_circle (center -2.75 2.25) (end -2.6 2.25) (layer F.SilkS) (width 0.13))
+  (fp_circle (center -1.8 -0.7) (end -1.35 -0.7) (layer F.Mask) (width 0.3))
+  (fp_circle (center -1.8 0.7) (end -1.35 0.7) (layer F.Mask) (width 0.3))
+  (fp_circle (center -1.2 0.0) (end -0.75 0.0) (layer F.Mask) (width 0.3))
+  (fp_circle (center -0.6 -0.7) (end -0.15 -0.7) (layer F.Mask) (width 0.3))
+  (fp_circle (center -0.6 0.7) (end -0.15 0.7) (layer F.Mask) (width 0.3))
+  (fp_circle (center 0.6 0.7) (end 1.05 0.7) (layer F.Mask) (width 0.3))
+  (fp_circle (center 0.0 0.0) (end 0.45 0.0) (layer F.Mask) (width 0.3))
+  (fp_circle (center 0.6 -0.7) (end 1.05 -0.7) (layer F.Mask) (width 0.3))
+  (fp_circle (center 1.2 0.0) (end 1.65 0.0) (layer F.Mask) (width 0.3))
+  (fp_poly
+    (pts
+      (xy 1.2 -0.8)
+      (xy 2.1 -0.8)
+      (xy 2.1 0.3)
+    ) (layer F.Mask) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy 1.2 -0.8)
+      (xy 2.1 -0.8)
+      (xy 2.1 0.3)
+    ) (layer F.Paste) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy -1.4 -1.2)
+      (xy -1.0 -1.2)
+      (xy -1.0 -0.4)
+      (xy -1.4 -0.4)
+    ) (layer F.Paste) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy -0.2 -1.2)
+      (xy 0.2 -1.2)
+      (xy 0.2 -0.4)
+      (xy -0.2 -0.4)
+    ) (layer F.Paste) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy -0.2 0.4)
+      (xy 0.2 0.4)
+      (xy 0.2 1.2)
+      (xy -0.2 1.2)
+    ) (layer F.Paste) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy -1.4 0.4)
+      (xy -1.0 0.4)
+      (xy -1.0 1.2)
+      (xy -1.4 1.2)
+    ) (layer F.Paste) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy 1.0 0.4)
+      (xy 1.4 0.4)
+      (xy 1.4 1.2)
+      (xy 1.0 1.2)
+    ) (layer F.Paste) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy -2.1 -0.2)
+      (xy -1.7 -0.2)
+      (xy -1.7 0.2)
+      (xy -2.1 0.2)
+    ) (layer F.Paste) (width 0)
+  )
+  (fp_circle (center -0.6 0.0) (end -0.458581 0.0) (layer F.Paste) (width 0.3))
+  (fp_circle (center 0.6 0.0) (end 0.741419 0.0) (layer F.Paste) (width 0.3))
+  (fp_poly
+    (pts
+      (xy -1.91 -2.33)
+      (xy -1.59 -2.33)
+      (xy -1.59 -1.57)
+      (xy -1.91 -1.57)
+    ) (layer F.Mask) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy -0.405 1.62)
+      (xy 0.405 1.62)
+      (xy 0.405 2.38)
+      (xy -0.405 2.38)
+    ) (layer F.Mask) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy -1.41 -2.33)
+      (xy -1.09 -2.33)
+      (xy -1.09 -1.57)
+      (xy -1.41 -1.57)
+    ) (layer F.Mask) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy -0.91 -2.33)
+      (xy -0.59 -2.33)
+      (xy -0.59 -1.57)
+      (xy -0.91 -1.57)
+    ) (layer F.Mask) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy -0.41 -2.33)
+      (xy -0.09 -2.33)
+      (xy -0.09 -1.57)
+      (xy -0.41 -1.57)
+    ) (layer F.Mask) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy 0.09 -2.33)
+      (xy 0.41 -2.33)
+      (xy 0.41 -1.57)
+      (xy 0.09 -1.57)
+    ) (layer F.Mask) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy 0.59 -2.33)
+      (xy 0.91 -2.33)
+      (xy 0.91 -1.57)
+      (xy 0.59 -1.57)
+    ) (layer F.Mask) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy 1.09 -2.33)
+      (xy 1.41 -2.33)
+      (xy 1.41 -1.57)
+      (xy 1.09 -1.57)
+    ) (layer F.Mask) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy 1.59 -2.33)
+      (xy 1.91 -2.33)
+      (xy 1.91 -1.57)
+      (xy 1.59 -1.57)
+    ) (layer F.Mask) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy 1.59 1.62)
+      (xy 1.91 1.62)
+      (xy 1.91 2.38)
+      (xy 1.59 2.38)
+    ) (layer F.Mask) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy 1.09 1.62)
+      (xy 1.41 1.62)
+      (xy 1.41 2.38)
+      (xy 1.09 2.38)
+    ) (layer F.Mask) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy 0.59 1.62)
+      (xy 0.91 1.62)
+      (xy 0.91 2.38)
+      (xy 0.59 2.38)
+    ) (layer F.Mask) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy -0.91 1.62)
+      (xy -0.59 1.62)
+      (xy -0.59 2.38)
+      (xy -0.91 2.38)
+    ) (layer F.Mask) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy -1.41 1.62)
+      (xy -1.09 1.62)
+      (xy -1.09 2.38)
+      (xy -1.41 2.38)
+    ) (layer F.Mask) (width 0)
+  )
+  (fp_poly
+    (pts
+      (xy -1.91 1.62)
+      (xy -1.59 1.62)
+      (xy -1.59 2.38)
+      (xy -1.91 2.38)
+    ) (layer F.Mask) (width 0)
+  )
+  (fp_arc (start 1.8000004466 0.7) (end 2.0 0.3) (angle -233.13) (layer F.Mask) (width 0.3))
+)

@@ -1,0 +1,14 @@
+
+# KiCad personal settings
+*.kicad_prl
+
+# KiCad backup folders
+*-backups/
+
+# Lock files
+*.lck
+
+# Temporary files
+*.tmp
+*.bak
+*~
